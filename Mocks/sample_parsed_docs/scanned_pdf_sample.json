@@ -1,0 +1,8 @@
+{
+  "document_id": "doc_sample_scanned_001",
+  "document_type": "scanned_pdf",
+  "raw_text": "Gas detector GD-02 calibration overdue. Last calibrated 45 days ago exceeds 30 day limit.",
+  "page_count": 1,
+  "ocr_confidence": 0.83,
+  "source_filename": "scanned_calibration_log.pdf"
+}

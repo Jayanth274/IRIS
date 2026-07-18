@@ -1,0 +1,6 @@
+{
+  "text": "Pump-04 bearing wear observed during routine inspection.",
+  "embedding": [0.021, -0.114, 0.302, 0.087, -0.045, 0.198, 0.003, -0.267, 0.155, 0.091],
+  "model": "text-embedding-mock-v1",
+  "dimensions": 384
+}
