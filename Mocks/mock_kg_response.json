@@ -1,0 +1,11 @@
+{
+  "matches": [
+    {
+      "case_id": "case_101",
+      "similarity_score": 0.91,
+      "confidence_band": "strong_match",
+      "description": "Bearing wear detected on pump P-204",
+      "resolution": "Replaced bearing, realigned shaft"
+    }
+  ]
+}
